@@ -2,8 +2,7 @@
 
 Street racing career manager built with React. Buy cars from the dealership, tune them in your garage and beat the ten rivals of the blacklist one by one. Every first win pays a bounty and hands you the rival's car as a pink slip, while each race raises police heat that can end in a chase.
 
-**Live demo:** `https://<github-username>.github.io/ReactEndTerm/`
-
+**Live demo:** https://timafida999-star.github.io/ReactEndTerm/
 ## Features
 
 - **Dealership (primary entity, 140 cars)** with API-level search, 8 filters (class, drivetrain, body, make, country, min price, max price, min power), sorting by 7 fields, ascending/descending order, pagination with configurable page size. Everything is synced with URL query parameters.
