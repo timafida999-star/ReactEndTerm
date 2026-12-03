@@ -1,0 +1,242 @@
+[
+ {
+  "id": "rival-10",
+  "rank": 10,
+  "district": "Industrial Zone",
+  "alias": "Static",
+  "crew": "Sleeping District",
+  "parts": {
+   "engine": 1,
+   "turbo": 0,
+   "nitrous": 1,
+   "tires": 0,
+   "chassis": 0
+  },
+  "skill": 1.08,
+  "track": {
+   "name": "Industrial Zone Drag Strip",
+   "type": "drag",
+   "lengthKm": 0.4
+  },
+  "bounty": 2500,
+  "bio": "Started racing on borrowed parts behind the bus depot. Never backs down, rarely wins.",
+  "repReward": 40,
+  "carId": "car-004"
+ },
+ {
+  "id": "rival-09",
+  "rank": 9,
+  "district": "Abay",
+  "alias": "Mirage",
+  "crew": "Glass Lane",
+  "parts": {
+   "engine": 1,
+   "turbo": 1,
+   "nitrous": 0,
+   "tires": 1,
+   "chassis": 0
+  },
+  "skill": 1,
+  "track": {
+   "name": "Abay Avenue Circuit",
+   "type": "circuit",
+   "lengthKm": 4.2
+  },
+  "bounty": 4000,
+  "bio": "Disappears into traffic the moment the lights turn green.",
+  "repReward": 60,
+  "carId": "car-009"
+ },
+ {
+  "id": "rival-08",
+  "rank": 8,
+  "district": "Medeu",
+  "alias": "Kite",
+  "crew": "Foothill Runners",
+  "parts": {
+   "engine": 1,
+   "turbo": 1,
+   "nitrous": 0,
+   "tires": 2,
+   "chassis": 2
+  },
+  "skill": 0.89,
+  "track": {
+   "name": "Medeu Canyon Run",
+   "type": "canyon",
+   "lengthKm": 6.1
+  },
+  "bounty": 6000,
+  "bio": "Weighs every gram. Knows each hairpin of the mountain road by heart.",
+  "repReward": 80,
+  "carId": "car-008"
+ },
+ {
+  "id": "rival-07",
+  "rank": 7,
+  "district": "Al-Farabi",
+  "alias": "Volt",
+  "crew": "Redline Youth",
+  "parts": {
+   "engine": 2,
+   "turbo": 1,
+   "nitrous": 1,
+   "tires": 2,
+   "chassis": 1
+  },
+  "skill": 1.2,
+  "track": {
+   "name": "Al-Farabi Night Sprint",
+   "type": "sprint",
+   "lengthKm": 5.4
+  },
+  "bounty": 9000,
+  "bio": "Lives above nine thousand rpm and talks just as fast.",
+  "repReward": 110,
+  "carId": "car-006"
+ },
+ {
+  "id": "rival-06",
+  "rank": 6,
+  "district": "Kok-Tobe",
+  "alias": "Ghostline",
+  "crew": "Drift Union",
+  "parts": {
+   "engine": 2,
+   "turbo": 2,
+   "nitrous": 1,
+   "tires": 2,
+   "chassis": 2
+  },
+  "skill": 1.01,
+  "track": {
+   "name": "Kok-Tobe Serpentine",
+   "type": "canyon",
+   "lengthKm": 5.8
+  },
+  "bounty": 14000,
+  "bio": "Leaves only tire smoke behind. Nobody has seen the face under the hood.",
+  "repReward": 150,
+  "carId": "car-025"
+ },
+ {
+  "id": "rival-05",
+  "rank": 5,
+  "district": "Dostyk",
+  "alias": "Graf",
+  "crew": "Old Money",
+  "parts": {
+   "engine": 2,
+   "turbo": 2,
+   "nitrous": 2,
+   "tires": 2,
+   "chassis": 2
+  },
+  "skill": 1.2,
+  "track": {
+   "name": "Dostyk Avenue Sprint",
+   "type": "sprint",
+   "lengthKm": 6.6
+  },
+  "bounty": 22000,
+  "bio": "Inherited a fortune and spends it on parts. Cold, calculated, precise.",
+  "repReward": 200,
+  "carId": "car-030"
+ },
+ {
+  "id": "rival-04",
+  "rank": 4,
+  "district": "Airport",
+  "alias": "Nitro",
+  "crew": "Blue Flame",
+  "parts": {
+   "engine": 3,
+   "turbo": 3,
+   "nitrous": 3,
+   "tires": 2,
+   "chassis": 1
+  },
+  "skill": 1.14,
+  "track": {
+   "name": "Airport Road Drag",
+   "type": "drag",
+   "lengthKm": 0.8
+  },
+  "bounty": 35000,
+  "bio": "Every bottle in the trunk is full. Every launch is a gamble.",
+  "repReward": 260,
+  "carId": "car-017"
+ },
+ {
+  "id": "rival-03",
+  "rank": 3,
+  "district": "Kapchagay Road",
+  "alias": "Saint",
+  "crew": "Halo",
+  "parts": {
+   "engine": 3,
+   "turbo": 2,
+   "nitrous": 2,
+   "tires": 3,
+   "chassis": 2
+  },
+  "skill": 1.03,
+  "track": {
+   "name": "Kapchagay Highway Run",
+   "type": "highway",
+   "lengthKm": 14.5
+  },
+  "bounty": 55000,
+  "bio": "Calm voice, clean car, no mercy past two hundred kilometers per hour.",
+  "repReward": 340,
+  "carId": "car-057"
+ },
+ {
+  "id": "rival-02",
+  "rank": 2,
+  "district": "Esentai",
+  "alias": "Kaiser",
+  "crew": "Iron Circle",
+  "parts": {
+   "engine": 3,
+   "turbo": 3,
+   "nitrous": 2,
+   "tires": 3,
+   "chassis": 3
+  },
+  "skill": 1.17,
+  "track": {
+   "name": "Esentai Ring",
+   "type": "circuit",
+   "lengthKm": 7.3
+  },
+  "bounty": 85000,
+  "bio": "Runs the strongest crew in the city. Treats every race like a business deal.",
+  "repReward": 450,
+  "carId": "car-088"
+ },
+ {
+  "id": "rival-01",
+  "rank": 1,
+  "district": "Ring Road",
+  "alias": "Crown",
+  "crew": "Redline Syndicate",
+  "parts": {
+   "engine": 3,
+   "turbo": 3,
+   "nitrous": 3,
+   "tires": 3,
+   "chassis": 3
+  },
+  "skill": 1.11,
+  "track": {
+   "name": "Ring Road Final",
+   "type": "highway",
+   "lengthKm": 18
+  },
+  "bounty": 150000,
+  "bio": "Head of the syndicate. Beat the Crown and the whole city knows your name.",
+  "repReward": 700,
+  "carId": "car-106"
+ }
+]

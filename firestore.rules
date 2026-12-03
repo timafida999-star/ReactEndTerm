@@ -1,0 +1,46 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function validPlayer() {
+      let data = request.resource.data;
+      return data.cash is number && data.cash >= 0
+        && data.rep is number && data.rep >= 0
+        && data.heat is number && data.heat >= 0 && data.heat <= 5
+        && data.defeated is list && data.defeated.size() <= 10;
+    }
+
+    function validBuild() {
+      let data = request.resource.data;
+      return data.name is string && data.name.size() >= 3 && data.name.size() <= 24
+        && data.color is string && data.color.matches('^#[0-9a-fA-F]{6}$')
+        && data.parts is map
+        && data.parts.engine <= 3 && data.parts.turbo <= 3 && data.parts.nitrous <= 3
+        && data.parts.tires <= 3 && data.parts.chassis <= 3;
+    }
+
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      allow create, update: if isOwner(uid) && validPlayer();
+      allow delete: if false;
+
+      match /garage/{buildId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid) && validBuild();
+      }
+
+      match /races/{raceId} {
+        allow read, create: if isOwner(uid);
+        allow update, delete: if false;
+      }
+
+      match /favorites/{carId} {
+        allow read, write: if isOwner(uid);
+      }
+    }
+  }
+}
